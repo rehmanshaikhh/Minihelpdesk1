@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MiniHelpDesk</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="logo">MiniHelpDesk <span class="logo-placeholder">[Logo]</span></div>
+        <button class="btn logout">Logout</button>
+    </header>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <a href="#" class="nav-link active">Dashboard</a>
+        <a href="#" class="nav-link">Tickets</a>
+        <a href="#" class="nav-link">New Ticket</a>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main">
+        <!-- Ticket List -->
+        <section class="card ticket-list">
+            <h2>Tickets</h2>
+            <ul id="tickets">
+                <li class="ticket">
+                    <div class="ticket-info">
+                        <div class="ticket-field"><strong>Subject:</strong> Server down</div>
+                        <div class="ticket-field"><strong>Description:</strong> Production server not responding.</div>
+                        <div class="ticket-field"><strong>Priority:</strong> High</div>
+                    </div>
+                    <button class="btn delete">Delete</button>
+                </li>
+                <li class="ticket">
+                    <div class="ticket-info">
+                        <div class="ticket-field"><strong>Subject:</strong> Password reset</div>
+                        <div class="ticket-field"><strong>Description:</strong> User cannot login, reset required.</div>
+                        <div class="ticket-field"><strong>Priority:</strong> Medium</div>
+                    </div>
+                    <button class="btn delete">Delete</button>
+                </li>
+                <li class="ticket">
+                    <div class="ticket-info">
+                        <div class="ticket-field"><strong>Subject:</strong> Website bug</div>
+                        <div class="ticket-field"><strong>Description:</strong> UI misalignment on homepage.</div>
+                        <div class="ticket-field"><strong>Priority:</strong> Low</div>
+                    </div>
+                    <button class="btn delete">Delete</button>
+                </li>
+                <li class="ticket">
+                    <div class="ticket-info">
+                        <div class="ticket-field"><strong>Subject:</strong> Email issue</div>
+                        <div class="ticket-field"><strong>Description:</strong> Emails are delayed for clients.</div>
+                        <div class="ticket-field"><strong>Priority:</strong> Medium</div>
+                    </div>
+                    <button class="btn delete">Delete</button>
+                </li>
+                <li class="ticket">
+                    <div class="ticket-info">
+                        <div class="ticket-field"><strong>Subject:</strong> New user setup</div>
+                        <div class="ticket-field"><strong>Description:</strong> Set up account for new employee.</div>
+                        <div class="ticket-field"><strong>Priority:</strong> Low</div>
+                    </div>
+                    <button class="btn delete">Delete</button>
+                </li>
+            </ul>
+        </section>
+
+        <!-- Create Ticket Form -->
+        <section class="card ticket-form">
+            <h2>Create Ticket</h2>
+            <form id="ticketForm">
+                <input type="text" id="title" class="input" placeholder="Subject">
+                <textarea id="description" class="input" placeholder="Description"></textarea>
+                <select id="priority" class="input">
+                    <option value="" disabled selected>Priority</option>
+                    <option value="Low">Low</option>
+                    <option value="Medium">Medium</option>
+                    <option value="High">High</option>
+                </select>
+
+                <p id="error" class="error"></p>
+                <button type="submit" class="btn create">Create Ticket</button>
+            </form>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
